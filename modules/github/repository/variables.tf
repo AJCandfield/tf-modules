@@ -92,6 +92,12 @@ variable "secret_scanning_push_protection" {
   default     = true
 }
 
+variable "protect_main" {
+  description = "Require pull requests on main."
+  type        = bool
+  default     = false
+}
+
 variable "required_status_checks" {
   description = "Status-check contexts required before pull requests can merge into main."
   type        = set(string)
