@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.0](https://github.com/AJCandfield/tf-modules/compare/github/repository-v0.2.0...github/repository-v0.3.0) (2026-12-25)
+
+
+### Features
+
+* **github/repository:** make main branch protection optional ([#32](https://github.com/AJCandfield/tf-modules/issues/32)) ([adf431d](https://github.com/AJCandfield/tf-modules/commit/adf431d3d50088d342300acebcf6d5bbff2a141e))
+
 ## [0.2.0](https://github.com/AJCandfield/tf-modules/compare/github/repository-v0.1.0...github/repository-v0.2.0) (2026-08-26)
 
 
