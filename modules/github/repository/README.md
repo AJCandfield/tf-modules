@@ -44,7 +44,7 @@ No modules.
 | <a name="input_has_projects"></a> [has\_projects](#input\_has\_projects) | Enable GitHub Projects for the repository. | `bool` | `false` | no |
 | <a name="input_has_wiki"></a> [has\_wiki](#input\_has\_wiki) | Enable the repository wiki. | `bool` | `false` | no |
 | <a name="input_name"></a> [name](#input\_name) | Repository name. | `string` | n/a | yes |
-| <a name="input_protect_main"></a> [protect\_main](#input\_protect\_main) | Require pull requests on main. Set to true when upgrading to retain existing branch protection. | `bool` | `false` | no |
+| <a name="input_protect_main"></a> [protect\_main](#input\_protect\_main) | Require pull requests on main. | `bool` | `false` | no |
 | <a name="input_required_status_checks"></a> [required\_status\_checks](#input\_required\_status\_checks) | Status-check contexts required before pull requests can merge into main. | `set(string)` | `[]` | no |
 | <a name="input_secret_scanning"></a> [secret\_scanning](#input\_secret\_scanning) | Enable GitHub secret scanning where supported. | `bool` | `true` | no |
 | <a name="input_secret_scanning_push_protection"></a> [secret\_scanning\_push\_protection](#input\_secret\_scanning\_push\_protection) | Block pushes containing detected secrets where supported. | `bool` | `true` | no |

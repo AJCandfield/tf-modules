@@ -93,7 +93,7 @@ variable "secret_scanning_push_protection" {
 }
 
 variable "protect_main" {
-  description = "Require pull requests on main. Set to true when upgrading to retain existing branch protection."
+  description = "Require pull requests on main."
   type        = bool
   default     = false
 }
